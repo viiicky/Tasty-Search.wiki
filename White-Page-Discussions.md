@@ -1,4 +1,4 @@
-![White Page Discussion 01](https://drive.google.com/open?id=0B7YFkdzkC4JGVnpvZ0VEUi1qblE)
+[[https://drive.google.com/open?id=0B7YFkdzkC4JGVnpvZ0VEUi1qblE]]
 
 ![White Page Discussion 02](https://drive.google.com/open?id=0B7YFkdzkC4JGUERnamxwbkdpNVU)
 
